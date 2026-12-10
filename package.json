@@ -9,7 +9,7 @@
     "scripts": {
         "build": "tsc -p tsconfig.build.json",
         "start": "node dist/main.js",
-        "dev": "tsx watch src/index.ts",
+        "dev": "tsx watch src/main.ts",
         "tscheck": "tsc --noEmit",
         "lint": "eslint . --fix",
         "lint:check": "eslint ."

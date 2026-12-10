@@ -18,6 +18,7 @@
 
         "strictPropertyInitialization": true,
         "noImplicitReturns": true,
+        "noUncheckedIndexedAccess": true,
 
         "lib": ["ES2022"],
         "types": ["node"]

@@ -13,11 +13,12 @@
         "declaration": false,
         "sourceMap": true,
 
-        "experimentalDecorators": true,
-        "emitDecoratorMetadata": true,
+        "experimentalDecorators": false,
+        "emitDecoratorMetadata": false,
 
-        "strictPropertyInitialization": false,
+        "strictPropertyInitialization": true,
         "noImplicitReturns": true,
+        "noUncheckedIndexedAccess": true,
 
         "lib": ["ES2022"],
         "types": ["node"]

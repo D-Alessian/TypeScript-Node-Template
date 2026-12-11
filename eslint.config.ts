@@ -41,8 +41,6 @@ export default defineConfig(
         },
         rules: {
             "eqeqeq": ["error", "always"],
-            "default-param-last": "error",
-            "dot-notation": "error",
             "no-implicit-coercion": "warn",
             "no-param-reassign": "warn",
 
@@ -76,6 +74,8 @@ export default defineConfig(
             "@typescript-eslint/strict-boolean-expressions": "error",
             "@typescript-eslint/switch-exhaustiveness-check": "error",
             "@typescript-eslint/return-await": ["error", "in-try-catch"],
+            "@typescript-eslint/dot-notation": "error",
+            "@typescript-eslint/default-param-last": "error",
 
             "@typescript-eslint/explicit-function-return-type": [
                 "warn",

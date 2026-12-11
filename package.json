@@ -31,6 +31,6 @@
         "typescript-eslint": "^8.62.1"
     },
     "engines": {
-        "node": ">=22.13.0"
+        "node": "^22.13.0 || >=24"
     }
 }
